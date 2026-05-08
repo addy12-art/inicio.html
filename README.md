@@ -1,2 +1,2 @@
-# inicio.html
-inicio.html dev web
+# index.html
+index.html dev web
